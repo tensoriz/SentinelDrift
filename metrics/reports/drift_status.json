@@ -1,0 +1,28 @@
+{
+    "timestamp": "2026-01-17T17:36:53.785000",
+    "data_drift": true,
+    "data_drift_details": {
+        "age": {
+            "statistic": 0.189,
+            "p_value": 1.2641264491666952e-08,
+            "drift": true
+        },
+        "income": {
+            "statistic": 0.2725,
+            "p_value": 1.4327535001422273e-17,
+            "drift": true
+        },
+        "credit_score": {
+            "statistic": 0.022,
+            "p_value": 0.9993492550534292,
+            "drift": false
+        },
+        "debt_ratio": {
+            "statistic": 0.06266666666666666,
+            "p_value": 0.24687743648133692,
+            "drift": false
+        }
+    },
+    "concept_drift_proxy": true,
+    "summary": "Drift Detected - Retrain Recommended"
+}

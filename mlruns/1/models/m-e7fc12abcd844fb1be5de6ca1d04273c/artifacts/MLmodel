@@ -1,0 +1,22 @@
+artifact_path: /home/tensoriz/Modelos/SentinelDrift/mlruns/1/models/m-e7fc12abcd844fb1be5de6ca1d04273c/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.14.2
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+mlflow_version: 3.8.1
+model_id: m-e7fc12abcd844fb1be5de6ca1d04273c
+model_size_bytes: 483711
+model_uuid: m-e7fc12abcd844fb1be5de6ca1d04273c
+prompts: null
+run_id: 7c435d4a9f13472da8e69e72b4cd1a67
+utc_time_created: '2026-01-17 20:34:44.227998'

@@ -1,0 +1,26 @@
+
+E
+%
+__dummy"
+__dummy_idJsentinel_drift
+¨ä¯Ëğ¾µ¯¨ä¯Ëğ¾µ¯
+B
+"
+user_id"user_idJsentinel_drift
+¨ä¯ËèğÁ¯¨ä¯ËèğÁ¯1"$c814eb9a-93c0-47c2-aa08-ca0f5d7c06e6*¨ä¯Ëøü¯2„
+ã
+user_credit_featuressentinel_driftuser_id"
+age"
+
+income"
+credit_score"
+
+debt_ratio2€£:å	timestampZA?/home/tensoriz/Modelos/SentinelDrift/data/raw/reference.parquetŠ1feast.infra.offline_stores.file_source.FileSource¢?/home/tensoriz/Modelos/SentinelDrift/data/raw/reference.parquet’¨ä¯Ë¸Å”"¨ä¯ËĞÛ¡¯@b
+user_id
+¨ä¯Ë°µÍ¯¨ä¯Ë°µÍ¯Rœ
+™
+,feast.infra.online_stores.sqlite.SqliteTable"i
+B/home/tensoriz/Modelos/SentinelDrift/features/data/online_store.db#sentinel_drift_user_credit_featuresbö	timestampZA?/home/tensoriz/Modelos/SentinelDrift/data/raw/reference.parquetŠ1feast.infra.offline_stores.file_source.FileSource¢?/home/tensoriz/Modelos/SentinelDrift/data/raw/reference.parquetªsentinel_drift’¨ä¯Ë¸Å”"¨ä¯ËĞÛ¡¯Š0
+
+sentinel_drift
+¨ä¯Ë¸Ğ¨ä¯Ë¸Ğ

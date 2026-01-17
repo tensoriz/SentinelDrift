@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+mlflow
+dvc
+feast
+evidently
+fastapi
+uvicorn
+prometheus-client
+matplotlib
+joblib
+pyarrow
